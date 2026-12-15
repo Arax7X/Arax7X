@@ -21,6 +21,19 @@
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arax7X&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
+## Earning GitHub achievements
+
+GitHub achievements are awarded automatically by real activity and cannot be granted by README or automation changes.
+
+Useful ways to grow the profile:
+
+- Merge or close pull requests to earn Pull Shark and coding activity achievements.
+- Open and close an issue or pull request quickly for Quickdraw.
+- Share pull request co-authorship or collaborate through paired reviews for Pair Extraordinaire.
+- Publish projects that receive public stars to earn Starstruck at higher tiers.
+- Contribute consistently across repositories for sustained activity achievements.
+- Sponsor maintainers or projects to add the Public Sponsor badge.
+
 I build developer tools, infrastructure utilities, and practical interfaces.
 
 ## Featured work
