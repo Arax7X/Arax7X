@@ -36,6 +36,14 @@ The cybersecurity-focused projects form a local-first, read-only workflow:
 
 These tools avoid remote scanning, exploit execution, packet crafting, and credential collection.
 
+## Example defensive workflow
+
+1. Run `sentinel-kit` for local Linux posture.
+2. Use `proc-lens --deleted-only` to inspect deleted executable references.
+3. Review authentication activity with `log-sentinel`.
+4. Analyze owned packet captures with `packet-scope`.
+5. Run `repo-shield` before merging or publishing repository changes.
+
 ### Interfaces and visualization
 
 | Project | Description | Stack |
