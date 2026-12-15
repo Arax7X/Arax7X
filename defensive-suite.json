@@ -5,36 +5,42 @@
     {
       "name": "sentinel-kit",
       "type": "Linux posture",
+      "release": "v0.1.0",
       "url": "https://github.com/Arax7X/sentinel-kit",
       "command": "cargo run"
     },
     {
       "name": "proc-lens",
       "type": "Process provenance",
+      "release": "v0.1.0",
       "url": "https://github.com/Arax7X/proc-lens",
       "command": "cargo run -- --deleted-only"
     },
     {
       "name": "log-sentinel",
       "type": "Authentication log analysis",
+      "release": "v0.1.0",
       "url": "https://github.com/Arax7X/log-sentinel",
       "command": "python3 log_sentinel.py examples/auth.log"
     },
     {
       "name": "packet-scope",
       "type": "Offline packet capture analysis",
+      "release": "v0.1.0",
       "url": "https://github.com/Arax7X/packet-scope",
       "command": "python3 packet_scope.py examples/dns.pcap"
     },
     {
       "name": "repo-shield",
       "type": "Repository supply-chain preflight",
+      "release": "v0.1.0",
       "url": "https://github.com/Arax7X/repo-shield",
       "command": "python3 repo_shield.py examples"
     },
     {
       "name": "event-fuse",
       "type": "Cross-log incident correlation",
+      "release": "v0.1.0",
       "url": "https://github.com/Arax7X/event-fuse",
       "command": "python3 event_fuse.py examples/events.jsonl"
     }
