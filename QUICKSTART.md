@@ -50,6 +50,14 @@ cd event-fuse
 python3 event_fuse.py examples/events.jsonl
 ```
 
+## PolicyLens
+
+```bash
+git clone https://github.com/Arax7X/policy-lens
+cd policy-lens
+python3 policy_lens.py examples/wildcard-policy.json
+```
+
 ## Print the suite overview
 
 ```bash

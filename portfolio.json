@@ -112,5 +112,12 @@
     "stack": ["Python", "Correlation", "JSONL"],
     "release": "v0.1.0",
     "url": "https://github.com/Arax7X/event-fuse"
+  },
+  {
+    "name": "policy-lens",
+    "category": "Defensive security",
+    "stack": ["Python", "Authorization", "Policy"],
+    "release": "unreleased",
+    "url": "https://github.com/Arax7X/policy-lens"
   }
 ]

@@ -24,6 +24,7 @@ I build developer tools, infrastructure utilities, and practical interfaces.
 | [packet-scope](https://github.com/Arax7X/packet-scope) | Offline PCAP protocol and DNS summary analyzer | Python |
 | [log-sentinel](https://github.com/Arax7X/log-sentinel) | Offline Linux authentication-log baseline analyzer | Python |
 | [event-fuse](https://github.com/Arax7X/event-fuse) | Offline cross-log incident correlation | Python |
+| [policy-lens](https://github.com/Arax7X/policy-lens) | Offline authorization-policy risk auditor | Python |
 
 ## Defensive security suite
 
@@ -35,6 +36,7 @@ The cybersecurity-focused projects form a local-first, read-only workflow:
 4. **[packet-scope](https://github.com/Arax7X/packet-scope)** summarizes offline packet captures.
 5. **[repo-shield](https://github.com/Arax7X/repo-shield)** preflights source repositories for supply-chain risks.
 6. **[event-fuse](https://github.com/Arax7X/event-fuse)** correlates defensive events across JSONL log sources.
+7. **[policy-lens](https://github.com/Arax7X/policy-lens)** audits authorization-policy wildcard and condition risks.
 
 These tools avoid remote scanning, exploit execution, packet crafting, and credential collection.
 
