@@ -26,6 +26,7 @@ def main() -> int:
         "proc-lens",
         "packet-scope",
         "log-sentinel",
+        "event-fuse",
     }
     missing = sorted(required - names)
     if missing:
