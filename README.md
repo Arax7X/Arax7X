@@ -20,6 +20,7 @@ I build developer tools, infrastructure utilities, and practical interfaces.
 |---|---|---|
 | [sentinel-kit](https://github.com/Arax7X/sentinel-kit) | Local Linux posture and exposure auditor | Rust |
 | [repo-shield](https://github.com/Arax7X/repo-shield) | Offline supply-chain and repository preflight scanner | Python |
+| [proc-lens](https://github.com/Arax7X/proc-lens) | Read-only Linux process provenance and deleted-binary inspector | Rust |
 
 ### Interfaces and visualization
 
