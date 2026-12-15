@@ -1,0 +1,43 @@
+# Defensive security suite quickstart
+
+Run only on systems and captures you own or are authorized to inspect.
+
+## SentinelKit
+
+```bash
+git clone https://github.com/Arax7X/sentinel-kit
+cd sentinel-kit
+cargo run
+```
+
+## ProcLens
+
+```bash
+git clone https://github.com/Arax7X/proc-lens
+cd proc-lens
+cargo run -- --deleted-only
+```
+
+## LogSentinel
+
+```bash
+git clone https://github.com/Arax7X/log-sentinel
+cd log-sentinel
+python3 log_sentinel.py examples/auth.log
+```
+
+## PacketScope
+
+```bash
+git clone https://github.com/Arax7X/packet-scope
+cd packet-scope
+python3 packet_scope.py examples/dns.pcap
+```
+
+## RepoShield
+
+```bash
+git clone https://github.com/Arax7X/repo-shield
+cd repo-shield
+python3 repo_shield.py examples
+```
