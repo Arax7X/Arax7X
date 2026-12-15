@@ -1,5 +1,7 @@
 # Arax7X
 
+![Portfolio CI](https://github.com/Arax7X/Arax7X/actions/workflows/check.yml/badge.svg)
+
 I build developer tools, infrastructure utilities, and practical interfaces.
 
 ## Featured work
