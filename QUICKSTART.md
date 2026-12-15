@@ -41,3 +41,11 @@ git clone https://github.com/Arax7X/repo-shield
 cd repo-shield
 python3 repo_shield.py examples
 ```
+
+## EventFuse
+
+```bash
+git clone https://github.com/Arax7X/event-fuse
+cd event-fuse
+python3 event_fuse.py examples/events.jsonl
+```
