@@ -31,6 +31,12 @@
       "type": "Repository supply-chain preflight",
       "url": "https://github.com/Arax7X/repo-shield",
       "command": "python3 repo_shield.py examples"
+    },
+    {
+      "name": "event-fuse",
+      "type": "Cross-log incident correlation",
+      "url": "https://github.com/Arax7X/event-fuse",
+      "command": "python3 event_fuse.py examples/events.jsonl"
     }
   ]
 }
