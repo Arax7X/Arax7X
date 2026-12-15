@@ -88,5 +88,11 @@
     "category": "Defensive security",
     "stack": ["Rust", "Linux", "/proc"],
     "url": "https://github.com/Arax7X/proc-lens"
+  },
+  {
+    "name": "packet-scope",
+    "category": "Defensive security",
+    "stack": ["Python", "PCAP", "DNS"],
+    "url": "https://github.com/Arax7X/packet-scope"
   }
 ]
