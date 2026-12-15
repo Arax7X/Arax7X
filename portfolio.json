@@ -119,5 +119,12 @@
     "stack": ["Python", "Authorization", "Policy"],
     "release": "v0.1.0",
     "url": "https://github.com/Arax7X/policy-lens"
+  },
+  {
+    "name": "container-lens",
+    "category": "Defensive security",
+    "stack": ["Python", "Docker", "Containers"],
+    "release": "unreleased",
+    "url": "https://github.com/Arax7X/container-lens"
   }
 ]

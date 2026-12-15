@@ -58,6 +58,14 @@ cd policy-lens
 python3 policy_lens.py examples/wildcard-policy.json
 ```
 
+## ContainerLens
+
+```bash
+git clone https://github.com/Arax7X/container-lens
+cd container-lens
+python3 container_lens.py examples/Dockerfile
+```
+
 ## Print the suite overview
 
 ```bash
