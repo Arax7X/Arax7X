@@ -45,4 +45,13 @@ RepoShield score: 85/100
 [high] supply-chain package.json — postinstall lifecycle script detected
 ```
 
+## EventFuse
+
+```text
+Events: 4
+Score: 77/100
+[high] privilege-and-auth-correlation
+[medium] repeated-auth-source
+```
+
 These are synthetic examples. Real findings vary by host, capture, and repository.
