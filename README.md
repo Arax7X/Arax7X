@@ -44,6 +44,8 @@ These tools avoid remote scanning, exploit execution, packet crafting, and crede
 4. Analyze owned packet captures with `packet-scope`.
 5. Run `repo-shield` before merging or publishing repository changes.
 
+See [QUICKSTART.md](QUICKSTART.md) for clone-and-run commands.
+
 ### Interfaces and visualization
 
 | Project | Description | Stack |
