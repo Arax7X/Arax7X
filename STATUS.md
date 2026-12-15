@@ -8,4 +8,4 @@
 | [PacketScope](https://github.com/Arax7X/packet-scope) | MIT | [v0.1.0](https://github.com/Arax7X/packet-scope/releases/tag/v0.1.0) | [SECURITY](https://github.com/Arax7X/packet-scope/blob/main/SECURITY.md) |
 | [LogSentinel](https://github.com/Arax7X/log-sentinel) | MIT | [v0.1.0](https://github.com/Arax7X/log-sentinel/releases/tag/v0.1.0) | [SECURITY](https://github.com/Arax7X/log-sentinel/blob/main/SECURITY.md) |
 | [EventFuse](https://github.com/Arax7X/event-fuse) | MIT | [v0.1.0](https://github.com/Arax7X/event-fuse/releases/tag/v0.1.0) | [SECURITY](https://github.com/Arax7X/event-fuse/blob/main/SECURITY.md) |
-| [PolicyLens](https://github.com/Arax7X/policy-lens) | MIT | unreleased | [SECURITY](https://github.com/Arax7X/policy-lens/blob/main/SECURITY.md) |
+| [PolicyLens](https://github.com/Arax7X/policy-lens) | MIT | [v0.1.0](https://github.com/Arax7X/policy-lens/releases/tag/v0.1.0) | [SECURITY](https://github.com/Arax7X/policy-lens/blob/main/SECURITY.md) |
