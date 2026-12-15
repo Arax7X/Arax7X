@@ -15,7 +15,7 @@ def main() -> int:
     print(data["name"])
     print(data["scope"])
     for tool in data["tools"]:
-        print(f"- {tool['name']}: {tool['type']}")
+        print(f"- {tool['name']} ({tool.get('release', 'unreleased')}): {tool['type']}")
         print(f"  {tool['url']}")
         print(f"  {tool['command']}")
     return 0
