@@ -1,0 +1,74 @@
+[
+  {
+    "name": "atlasbase",
+    "category": "Developer infrastructure",
+    "stack": ["Rust", "Supabase", "CLI"],
+    "url": "https://github.com/Arax7X/atlasbase"
+  },
+  {
+    "name": "spreadwatch",
+    "category": "Developer infrastructure",
+    "stack": ["Rust", "Forex", "CLI"],
+    "url": "https://github.com/Arax7X/spreadwatch"
+  },
+  {
+    "name": "relaykit",
+    "category": "Developer infrastructure",
+    "stack": ["Rust", "Routing", "CLI"],
+    "url": "https://github.com/Arax7X/relaykit"
+  },
+  {
+    "name": "mailhook",
+    "category": "Developer infrastructure",
+    "stack": ["Rust", "Email", "SDK"],
+    "url": "https://github.com/Arax7X/mailhook"
+  },
+  {
+    "name": "atlasgraph",
+    "category": "Interfaces",
+    "stack": ["React", "Vite", "SVG"],
+    "url": "https://github.com/Arax7X/atlasgraph"
+  },
+  {
+    "name": "atlas-chat",
+    "category": "Interfaces",
+    "stack": ["Next.js", "React", "API"],
+    "url": "https://github.com/Arax7X/atlas-chat"
+  },
+  {
+    "name": "atlas-splits",
+    "category": "Interfaces",
+    "stack": ["Next.js", "Python", "JSON"],
+    "url": "https://github.com/Arax7X/atlas-splits"
+  },
+  {
+    "name": "atlaspackages",
+    "category": "System tools",
+    "stack": ["Bash", "PKGBUILD", "Arch Linux"],
+    "url": "https://github.com/Arax7X/atlaspackages"
+  },
+  {
+    "name": "atlas-tabs",
+    "category": "System tools",
+    "stack": ["JavaScript", "Chrome", "Storage"],
+    "url": "https://github.com/Arax7X/atlas-tabs"
+  },
+  {
+    "name": "atlas-nvim",
+    "category": "System tools",
+    "stack": ["Lua", "Neovim"],
+    "url": "https://github.com/Arax7X/atlas-nvim"
+  },
+  {
+    "name": "atlas-image",
+    "category": "System tools",
+    "stack": ["Rust", "Image", "CLI"],
+    "url": "https://github.com/Arax7X/atlas-image"
+  },
+  {
+    "name": "atlas-tools",
+    "category": "Developer infrastructure",
+    "stack": ["Python", "Bash", "Git"],
+    "url": "https://github.com/Arax7X/atlas-tools"
+  }
+]

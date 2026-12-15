@@ -43,3 +43,7 @@ I build developer tools, infrastructure utilities, and practical interfaces.
 `Rust` `TypeScript` `JavaScript` `Python` `Lua` `Bash`
 
 `React` `Next.js` `Vite` `GitHub Actions` `Arch Linux`
+
+## Project manifest
+
+The canonical published-project list is maintained in [`portfolio.json`](portfolio.json).
