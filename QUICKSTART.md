@@ -49,3 +49,9 @@ git clone https://github.com/Arax7X/event-fuse
 cd event-fuse
 python3 event_fuse.py examples/events.jsonl
 ```
+
+## Print the suite overview
+
+```bash
+python3 scripts/suite_report.py
+```
