@@ -22,6 +22,7 @@ I build developer tools, infrastructure utilities, and practical interfaces.
 | [repo-shield](https://github.com/Arax7X/repo-shield) | Offline supply-chain and repository preflight scanner | Python |
 | [proc-lens](https://github.com/Arax7X/proc-lens) | Read-only Linux process provenance and deleted-binary inspector | Rust |
 | [packet-scope](https://github.com/Arax7X/packet-scope) | Offline PCAP protocol and DNS summary analyzer | Python |
+| [log-sentinel](https://github.com/Arax7X/log-sentinel) | Offline Linux authentication-log baseline analyzer | Python |
 
 ### Interfaces and visualization
 
