@@ -46,6 +46,7 @@ These tools avoid remote scanning, exploit execution, packet crafting, and crede
 
 See [QUICKSTART.md](QUICKSTART.md) for clone-and-run commands.
 See [EXAMPLES.md](EXAMPLES.md) for synthetic report output.
+See [STATUS.md](STATUS.md) for the defensive project status table.
 
 ### Interfaces and visualization
 
