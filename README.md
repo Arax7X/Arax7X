@@ -34,6 +34,15 @@ Useful ways to grow the profile:
 - Contribute consistently across repositories for sustained activity achievements.
 - Sponsor maintainers or projects to add the Public Sponsor badge.
 
+## 30-day badge growth roadmap
+
+1. Publish one useful release from the defensive security suite.
+2. Open and merge at least one pull request each week.
+3. Review or co-author pull requests in another repository.
+4. Create and resolve issues for real bugs or documentation gaps.
+5. Promote the strongest project and encourage users to star or fork it.
+6. Keep a consistent contribution graph instead of concentrating work into one day.
+
 I build developer tools, infrastructure utilities, and practical interfaces.
 
 ## Featured work
