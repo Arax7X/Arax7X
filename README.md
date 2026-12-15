@@ -14,6 +14,13 @@ I build developer tools, infrastructure utilities, and practical interfaces.
 | [mailhook](https://github.com/Arax7X/mailhook) | Typed email payload and HTTP provider client | Rust |
 | [atlas-tools](https://github.com/Arax7X/atlas-tools) | Dependency-light text and repository utilities | Bash / Python |
 
+### Defensive security
+
+| Project | Description | Stack |
+|---|---|---|
+| [sentinel-kit](https://github.com/Arax7X/sentinel-kit) | Local Linux posture and exposure auditor | Rust |
+| [repo-shield](https://github.com/Arax7X/repo-shield) | Offline supply-chain and repository preflight scanner | Python |
+
 ### Interfaces and visualization
 
 | Project | Description | Stack |
