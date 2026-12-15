@@ -21,28 +21,6 @@
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arax7X&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
-## Earning GitHub achievements
-
-GitHub achievements are awarded automatically by real activity and cannot be granted by README or automation changes.
-
-Useful ways to grow the profile:
-
-- Merge or close pull requests to earn Pull Shark and coding activity achievements.
-- Open and close an issue or pull request quickly for Quickdraw.
-- Share pull request co-authorship or collaborate through paired reviews for Pair Extraordinaire.
-- Publish projects that receive public stars to earn Starstruck at higher tiers.
-- Contribute consistently across repositories for sustained activity achievements.
-- Sponsor maintainers or projects to add the Public Sponsor badge.
-
-## 30-day badge growth roadmap
-
-1. Publish one useful release from the defensive security suite.
-2. Open and merge at least one pull request each week.
-3. Review or co-author pull requests in another repository.
-4. Create and resolve issues for real bugs or documentation gaps.
-5. Promote the strongest project and encourage users to star or fork it.
-6. Keep a consistent contribution graph instead of concentrating work into one day.
-
 I build developer tools, infrastructure utilities, and practical interfaces.
 
 ## Featured work
