@@ -29,6 +29,7 @@ def main() -> int:
         "event-fuse",
         "policy-lens",
         "container-lens",
+        "kube-lens",
     }
     missing = sorted(required - names)
     if missing:
