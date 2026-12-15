@@ -25,6 +25,7 @@ I build developer tools, infrastructure utilities, and practical interfaces.
 | [log-sentinel](https://github.com/Arax7X/log-sentinel) | Offline Linux authentication-log baseline analyzer | Python |
 | [event-fuse](https://github.com/Arax7X/event-fuse) | Offline cross-log incident correlation | Python |
 | [policy-lens](https://github.com/Arax7X/policy-lens) | Offline authorization-policy risk auditor | Python |
+| [container-lens](https://github.com/Arax7X/container-lens) | Offline Dockerfile and container build risk auditor | Python |
 
 ## Defensive security suite
 
@@ -37,6 +38,7 @@ The cybersecurity-focused projects form a local-first, read-only workflow:
 5. **[repo-shield](https://github.com/Arax7X/repo-shield)** preflights source repositories for supply-chain risks.
 6. **[event-fuse](https://github.com/Arax7X/event-fuse)** correlates defensive events across JSONL log sources.
 7. **[policy-lens](https://github.com/Arax7X/policy-lens)** audits authorization-policy wildcard and condition risks.
+8. **[container-lens](https://github.com/Arax7X/container-lens)** audits Dockerfiles for root, remote, and unpinned build risks.
 
 These tools avoid remote scanning, exploit execution, packet crafting, and credential collection.
 

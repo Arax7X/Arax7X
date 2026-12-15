@@ -28,6 +28,7 @@ def main() -> int:
         "log-sentinel",
         "event-fuse",
         "policy-lens",
+        "container-lens",
     }
     missing = sorted(required - names)
     if missing:
