@@ -10,4 +10,4 @@
 | [EventFuse](https://github.com/Arax7X/event-fuse) | MIT | [v0.1.0](https://github.com/Arax7X/event-fuse/releases/tag/v0.1.0) | [SECURITY](https://github.com/Arax7X/event-fuse/blob/main/SECURITY.md) |
 | [PolicyLens](https://github.com/Arax7X/policy-lens) | MIT | [v0.1.0](https://github.com/Arax7X/policy-lens/releases/tag/v0.1.0) | [SECURITY](https://github.com/Arax7X/policy-lens/blob/main/SECURITY.md) |
 | [ContainerLens](https://github.com/Arax7X/container-lens) | MIT | [v0.1.0](https://github.com/Arax7X/container-lens/releases/tag/v0.1.0) | [SECURITY](https://github.com/Arax7X/container-lens/blob/main/SECURITY.md) |
-| [KubeLens](https://github.com/Arax7X/kube-lens) | project in development | unreleased | project in development |
+| [KubeLens](https://github.com/Arax7X/kube-lens) | MIT | [v0.1.0](https://github.com/Arax7X/kube-lens/releases/tag/v0.1.0) | [SECURITY](https://github.com/Arax7X/kube-lens/blob/main/SECURITY.md) |
