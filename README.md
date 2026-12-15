@@ -2,6 +2,25 @@
 
 ![Portfolio CI](https://github.com/Arax7X/Arax7X/actions/workflows/check.yml/badge.svg)
 
+## Profile badges
+
+![Followers](https://img.shields.io/github/followers/Arax7X?style=for-the-badge&logo=github)
+![Stars](https://img.shields.io/github/stars/Arax7X?style=for-the-badge&logo=github)
+![Profile views](https://komarev.com/ghpvc/?username=Arax7X&style=for-the-badge&color=blue)
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Arax7X&theme=darkhub&no-frame=true&row=1&margin-w=12" alt="GitHub trophies" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Arax7X&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Arax7X&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arax7X&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
 I build developer tools, infrastructure utilities, and practical interfaces.
 
 ## Featured work
