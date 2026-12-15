@@ -45,6 +45,7 @@ These tools avoid remote scanning, exploit execution, packet crafting, and crede
 5. Run `repo-shield` before merging or publishing repository changes.
 
 See [QUICKSTART.md](QUICKSTART.md) for clone-and-run commands.
+See [EXAMPLES.md](EXAMPLES.md) for synthetic report output.
 
 ### Interfaces and visualization
 
