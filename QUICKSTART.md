@@ -66,6 +66,15 @@ cd container-lens
 python3 container_lens.py examples/Dockerfile
 ```
 
+## KubeLens
+
+```bash
+git clone https://github.com/Arax7X/kube-lens
+cd kube-lens
+pip install pyyaml
+python3 kube_lens.py examples/risky-pod.yaml
+```
+
 ## Print the suite overview
 
 ```bash

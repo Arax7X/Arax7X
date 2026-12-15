@@ -57,6 +57,13 @@
       "release": "v0.1.0",
       "url": "https://github.com/Arax7X/container-lens",
       "command": "python3 container_lens.py examples/Dockerfile"
+    },
+    {
+      "name": "kube-lens",
+      "type": "Kubernetes manifest risk audit",
+      "release": "unreleased",
+      "url": "https://github.com/Arax7X/kube-lens",
+      "command": "python3 kube_lens.py examples/risky-pod.yaml"
     }
   ]
 }
