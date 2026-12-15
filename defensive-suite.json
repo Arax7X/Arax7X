@@ -54,7 +54,7 @@
     {
       "name": "container-lens",
       "type": "Container build risk audit",
-      "release": "unreleased",
+      "release": "v0.1.0",
       "url": "https://github.com/Arax7X/container-lens",
       "command": "python3 container_lens.py examples/Dockerfile"
     }
