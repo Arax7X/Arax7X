@@ -7,14 +7,15 @@ I build practical developer tools: Rust CLIs, browser extensions, and offline se
 | | Project | What it does |
 | --- | --- | --- |
 | ⏱️ | **[atlas-cron](https://github.com/Arax7X/atlas-cron)** | Cron expressions done properly: next runs across time zones and daylight saving, plain-English explanations, and a job runner. Rust library + CLI |
+| 📈 | **[atlas-chart](https://github.com/Arax7X/atlas-chart)** | Clean, accessible SVG charts with zero dependencies, from Rust or straight from CSV, including candlesticks for market data |
 | 🧲 | **[atlas-grab](https://github.com/Arax7X/atlas-grab)** | Chrome extension that finds every image, video, audio file and document on a page and downloads them, one by one or as a ZIP |
-| 🛡️ | **[sentinel-kit](https://github.com/Arax7X/sentinel-kit)** | Local Linux posture and exposure auditor, the entry point of the defensive suite below |
 
 ## Developer tools
 
 | Project | Description | Stack |
 |---|---|---|
 | [atlas-cron](https://github.com/Arax7X/atlas-cron) | DST-aware cron scheduling, explanations and a job runner | Rust |
+| [atlas-chart](https://github.com/Arax7X/atlas-chart) | Zero-dependency SVG charts and a CSV-to-chart CLI | Rust |
 | [atlasbase](https://github.com/Arax7X/atlasbase) | Supabase project diagnostics and migration workflows | Rust |
 | [mailhook](https://github.com/Arax7X/mailhook) | Typed email payload and HTTP provider client | Rust |
 | [relaykit](https://github.com/Arax7X/relaykit) | Priority-based routing for structured signals | Rust |
