@@ -1,63 +1,37 @@
-# Arax7X
+# Hi, I'm Anastacia 👋
 
-I build developer tools, infrastructure utilities, and practical interfaces.
+I build practical developer tools: Rust CLIs, browser extensions, and offline security auditors that are small, tested, and do one job well.
 
-## Featured work
+**Featured**
 
-### Developer infrastructure
+| | Project | What it does |
+| --- | --- | --- |
+| ⏱️ | **[atlas-cron](https://github.com/Arax7X/atlas-cron)** | Cron expressions done properly: next runs across time zones and daylight saving, plain-English explanations, and a job runner. Rust library + CLI |
+| 🧲 | **[atlas-grab](https://github.com/Arax7X/atlas-grab)** | Chrome extension that finds every image, video, audio file and document on a page and downloads them, one by one or as a ZIP |
+| 🛡️ | **[sentinel-kit](https://github.com/Arax7X/sentinel-kit)** | Local Linux posture and exposure auditor, the entry point of the defensive suite below |
+
+## Developer tools
 
 | Project | Description | Stack |
 |---|---|---|
+| [atlas-cron](https://github.com/Arax7X/atlas-cron) | DST-aware cron scheduling, explanations and a job runner | Rust |
 | [atlasbase](https://github.com/Arax7X/atlasbase) | Supabase project diagnostics and migration workflows | Rust |
-| [spreadwatch](https://github.com/Arax7X/spreadwatch) | Forex bid/ask spread recorder and threshold monitor | Rust |
-| [relaykit](https://github.com/Arax7X/relaykit) | Priority-based routing for structured signals | Rust |
 | [mailhook](https://github.com/Arax7X/mailhook) | Typed email payload and HTTP provider client | Rust |
+| [relaykit](https://github.com/Arax7X/relaykit) | Priority-based routing for structured signals | Rust |
+| [spreadwatch](https://github.com/Arax7X/spreadwatch) | Forex bid/ask spread recorder and threshold monitor | Rust |
 | [atlas-tools](https://github.com/Arax7X/atlas-tools) | Dependency-light text and repository utilities | Bash / Python |
 
-### Defensive security
+## Browser and desktop
 
 | Project | Description | Stack |
 |---|---|---|
-| [sentinel-kit](https://github.com/Arax7X/sentinel-kit) | Local Linux posture and exposure auditor | Rust |
-| [repo-shield](https://github.com/Arax7X/repo-shield) | Offline supply-chain and repository preflight scanner | Python |
-| [proc-lens](https://github.com/Arax7X/proc-lens) | Read-only Linux process provenance and deleted-binary inspector | Rust |
-| [packet-scope](https://github.com/Arax7X/packet-scope) | Offline PCAP protocol and DNS summary analyzer | Python |
-| [log-sentinel](https://github.com/Arax7X/log-sentinel) | Offline Linux authentication-log baseline analyzer | Python |
-| [event-fuse](https://github.com/Arax7X/event-fuse) | Offline cross-log incident correlation | Python |
-| [policy-lens](https://github.com/Arax7X/policy-lens) | Offline authorization-policy risk auditor | Python |
-| [container-lens](https://github.com/Arax7X/container-lens) | Offline Dockerfile and container build risk auditor | Python |
-| [kube-lens](https://github.com/Arax7X/kube-lens) | Offline Kubernetes manifest risk auditor | Python |
+| [atlas-grab](https://github.com/Arax7X/atlas-grab) | Media finder and bulk downloader with ZIP export | JavaScript (MV3) |
+| [atlas-tabs](https://github.com/Arax7X/atlas-tabs) | Save and restore browser windows as named workspaces | JavaScript (MV3) |
+| [atlas-image](https://github.com/Arax7X/atlas-image) | Local image inspection and resizing CLI | Rust |
+| [atlas-nvim](https://github.com/Arax7X/atlas-nvim) | Compact Neovim configuration | Lua |
+| [atlaspackages](https://github.com/Arax7X/atlaspackages) | Arch Linux package repository and build tooling | Bash / PKGBUILD |
 
-## Defensive security suite
-
-The cybersecurity-focused projects form a local-first, read-only workflow:
-
-1. **[sentinel-kit](https://github.com/Arax7X/sentinel-kit)** checks Linux posture and exposure.
-2. **[proc-lens](https://github.com/Arax7X/proc-lens)** inspects process provenance and deleted binaries.
-3. **[log-sentinel](https://github.com/Arax7X/log-sentinel)** baselines authentication-log activity.
-4. **[packet-scope](https://github.com/Arax7X/packet-scope)** summarizes offline packet captures.
-5. **[repo-shield](https://github.com/Arax7X/repo-shield)** preflights source repositories for supply-chain risks.
-6. **[event-fuse](https://github.com/Arax7X/event-fuse)** correlates defensive events across JSONL log sources.
-7. **[policy-lens](https://github.com/Arax7X/policy-lens)** audits authorization-policy wildcard and condition risks.
-8. **[container-lens](https://github.com/Arax7X/container-lens)** audits Dockerfiles for root, remote, and unpinned build risks.
-9. **[kube-lens](https://github.com/Arax7X/kube-lens)** audits Kubernetes manifests for privileged containers and unsafe host access.
-
-These tools avoid remote scanning, exploit execution, packet crafting, and credential collection.
-
-## Example defensive workflow
-
-1. Run `sentinel-kit` for local Linux posture.
-2. Use `proc-lens --deleted-only` to inspect deleted executable references.
-3. Review authentication activity with `log-sentinel`.
-4. Analyze owned packet captures with `packet-scope`.
-5. Run `repo-shield` before merging or publishing repository changes.
-
-See [QUICKSTART.md](QUICKSTART.md) for clone-and-run commands.
-See [EXAMPLES.md](EXAMPLES.md) for synthetic report output.
-See [STATUS.md](STATUS.md) for the defensive project status table.
-See [defensive-suite.json](defensive-suite.json) for machine-readable suite metadata.
-
-### Interfaces and visualization
+## Interfaces
 
 | Project | Description | Stack |
 |---|---|---|
@@ -65,28 +39,31 @@ See [defensive-suite.json](defensive-suite.json) for machine-readable suite meta
 | [atlas-chat](https://github.com/Arax7X/atlas-chat) | API-backed chat interface | Next.js |
 | [atlas-splits](https://github.com/Arax7X/atlas-splits) | Match and speedrun split dashboard | Next.js / Python |
 
-### System and desktop tools
+## Defensive security suite
 
-| Project | Description | Stack |
-|---|---|---|
-| [atlaspackages](https://github.com/Arax7X/atlaspackages) | Arch Linux package repository structure and build tooling | Bash / PKGBUILD |
-| [atlas-tabs](https://github.com/Arax7X/atlas-tabs) | Browser workspace and tab manager | JavaScript |
-| [atlas-nvim](https://github.com/Arax7X/atlas-nvim) | Compact Neovim configuration | Lua |
-| [atlas-image](https://github.com/Arax7X/atlas-image) | Local image inspection and resizing CLI | Rust |
+Nine local-first, read-only tools that work together. None of them scan remote hosts, run exploits, craft packets or collect credentials.
 
-## Focus
+| Step | Project | Checks | Stack |
+|---|---|---|---|
+| 1 | [sentinel-kit](https://github.com/Arax7X/sentinel-kit) | Linux posture and exposure | Rust |
+| 2 | [proc-lens](https://github.com/Arax7X/proc-lens) | Process provenance and deleted binaries | Rust |
+| 3 | [log-sentinel](https://github.com/Arax7X/log-sentinel) | Authentication-log baselines | Python |
+| 4 | [packet-scope](https://github.com/Arax7X/packet-scope) | Offline packet-capture summaries | Python |
+| 5 | [repo-shield](https://github.com/Arax7X/repo-shield) | Supply-chain preflight for repositories | Python |
+| 6 | [event-fuse](https://github.com/Arax7X/event-fuse) | Cross-log incident correlation | Python |
+| 7 | [policy-lens](https://github.com/Arax7X/policy-lens) | Authorization-policy wildcards and conditions | Python |
+| 8 | [container-lens](https://github.com/Arax7X/container-lens) | Dockerfile build risks | Python |
+| 9 | [kube-lens](https://github.com/Arax7X/kube-lens) | Kubernetes manifest risks | Python |
 
-- Rust CLIs and typed developer SDKs
-- Infrastructure, monitoring, and configuration tooling
-- Browser, editor, and terminal productivity
-- Small, reproducible tools with clear exit codes and JSON output
+[Quickstart](QUICKSTART.md) · [Example output](EXAMPLES.md) · [Project status](STATUS.md) · [Suite metadata](defensive-suite.json)
 
-## Stack
+## How I build
 
-`Rust` `TypeScript` `JavaScript` `Python` `Lua` `Bash`
+- Small tools with clear exit codes, JSON output and no surprises
+- Tests that cover the edge cases (daylight saving, leap years, real browsers)
+- CI on every push and automated releases
+- Minimal permissions and dependencies
 
-`React` `Next.js` `Vite` `GitHub Actions` `Arch Linux`
+`Rust` `TypeScript` `JavaScript` `Python` `Lua` `Bash` · `React` `Next.js` `Vite` `GitHub Actions` `Arch Linux`
 
-## Project manifest
-
-The canonical published-project list is maintained in [`portfolio.json`](portfolio.json).
+<sub>The full project list is kept in [`portfolio.json`](portfolio.json).</sub>
