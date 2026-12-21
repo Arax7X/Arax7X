@@ -8,7 +8,7 @@ I build practical developer tools: Rust CLIs, browser extensions, and offline se
 | --- | --- | --- |
 | ⏱️ | **[atlas-cron](https://github.com/Arax7X/atlas-cron)** | Cron expressions done properly: next runs across time zones and daylight saving, plain-English explanations, and a job runner. Rust library + CLI |
 | 📈 | **[atlas-chart](https://github.com/Arax7X/atlas-chart)** | Clean, accessible SVG charts with zero dependencies, from Rust or straight from CSV, including candlesticks for market data |
-| 🧲 | **[atlas-grab](https://github.com/Arax7X/atlas-grab)** | Chrome extension that finds every image, video, audio file and document on a page and downloads them, one by one or as a ZIP |
+| 🧲 | **[dexter](https://github.com/Arax7X/dexter)** | Chrome extension that finds every image, video, audio file and document on a page and downloads them, one by one or as a ZIP |
 
 ## Developer tools
 
@@ -26,7 +26,7 @@ I build practical developer tools: Rust CLIs, browser extensions, and offline se
 
 | Project | Description | Stack |
 |---|---|---|
-| [atlas-grab](https://github.com/Arax7X/atlas-grab) | Media finder and bulk downloader with ZIP export | JavaScript (MV3) |
+| [dexter](https://github.com/Arax7X/dexter) | Media finder and bulk downloader with ZIP export and a hover Save button | JavaScript (MV3) |
 | [atlas-tabs](https://github.com/Arax7X/atlas-tabs) | Save and restore browser windows as named workspaces | JavaScript (MV3) |
 | [atlas-image](https://github.com/Arax7X/atlas-image) | Local image inspection and resizing CLI | Rust |
 | [atlas-nvim](https://github.com/Arax7X/atlas-nvim) | Compact Neovim configuration | Lua |
