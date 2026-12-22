@@ -119,7 +119,8 @@
       "Chrome",
       "Storage"
     ],
-    "url": "https://github.com/Arax7X/atlas-tabs"
+    "url": "https://github.com/Arax7X/atlas-tabs",
+    "release": "v0.2.0"
   },
   {
     "name": "atlas-nvim",
