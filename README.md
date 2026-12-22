@@ -11,6 +11,7 @@ I build practical developer tools: Rust CLIs, browser extensions, and offline se
 | ⏱️ | **[atlas-cron](https://github.com/Arax7X/atlas-cron)** | Cron expressions done properly: next runs across time zones and daylight saving, plain-English explanations, and a job runner. Rust library + CLI | [![release](https://img.shields.io/github/v/release/Arax7X/atlas-cron?label=&color=1a1e38&labelColor=1a1e38)](https://github.com/Arax7X/atlas-cron/releases/latest) |
 | 📈 | **[atlas-chart](https://github.com/Arax7X/atlas-chart)** | Clean, accessible SVG charts with zero dependencies, from Rust or straight from CSV, including candlesticks for market data | [![release](https://img.shields.io/github/v/release/Arax7X/atlas-chart?label=&color=1a1e38&labelColor=1a1e38)](https://github.com/Arax7X/atlas-chart/releases/latest) |
 | 🧲 | **[dexter](https://github.com/Arax7X/dexter)** | Browser extension for Chrome and Firefox that finds every image, video, audio file and document on a page and downloads them, one by one or as a ZIP | [![release](https://img.shields.io/github/v/release/Arax7X/dexter?label=&color=1a1e38&labelColor=1a1e38)](https://github.com/Arax7X/dexter/releases/latest) |
+| 🗂️ | **[atlas-tabs](https://github.com/Arax7X/atlas-tabs)** | Chrome extension that saves a window's tabs as named workspaces and reopens them later, keyboard friendly and fully tested | [![release](https://img.shields.io/github/v/release/Arax7X/atlas-tabs?label=&color=1a1e38&labelColor=1a1e38)](https://github.com/Arax7X/atlas-tabs/releases/latest) |
 
 ## Developer tools
 
@@ -29,9 +30,9 @@ I build practical developer tools: Rust CLIs, browser extensions, and offline se
 | Project | Description | Stack |
 |---|---|---|
 | [dexter](https://github.com/Arax7X/dexter) | Media finder and bulk downloader with ZIP export and a hover Save button | JavaScript (MV3) |
-| [atlas-tabs](https://github.com/Arax7X/atlas-tabs) | Save and restore browser windows as named workspaces | JavaScript (MV3) |
+| [atlas-tabs](https://github.com/Arax7X/atlas-tabs) | Save and restore browser windows as named workspaces, no duplicates | JavaScript (MV3) |
 | [atlas-image](https://github.com/Arax7X/atlas-image) | Local image inspection and resizing CLI | Rust |
-| [atlas-nvim](https://github.com/Arax7X/atlas-nvim) | Compact Neovim configuration | Lua |
+| [atlas-nvim](https://github.com/Arax7X/atlas-nvim) | Compact Neovim configuration that still starts when plugins can't download | Lua |
 | [atlaspackages](https://github.com/Arax7X/atlaspackages) | Arch Linux package repository and build tooling | Bash / PKGBUILD |
 
 ## Interfaces
