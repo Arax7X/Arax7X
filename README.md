@@ -1,14 +1,16 @@
-# Hi, I'm Anastacia 👋
+<img src="assets/banner.svg" alt="Anastacia (Arax7X): developer tools, trading systems and security" width="100%">
 
-I build practical developer tools: Rust CLIs, browser extensions, and offline security auditors that are small, tested, and do one job well.
+### Hi, I'm Anastacia 👋
+
+I build practical developer tools: Rust CLIs, browser extensions, and offline security auditors that are small, tested, and do one job well. The featured projects below ship with tests, CI and downloadable releases.
 
 **Featured**
 
-| | Project | What it does |
-| --- | --- | --- |
-| ⏱️ | **[atlas-cron](https://github.com/Arax7X/atlas-cron)** | Cron expressions done properly: next runs across time zones and daylight saving, plain-English explanations, and a job runner. Rust library + CLI |
-| 📈 | **[atlas-chart](https://github.com/Arax7X/atlas-chart)** | Clean, accessible SVG charts with zero dependencies, from Rust or straight from CSV, including candlesticks for market data |
-| 🧲 | **[dexter](https://github.com/Arax7X/dexter)** | Chrome extension that finds every image, video, audio file and document on a page and downloads them, one by one or as a ZIP |
+| | Project | What it does | Latest |
+| --- | --- | --- | --- |
+| ⏱️ | **[atlas-cron](https://github.com/Arax7X/atlas-cron)** | Cron expressions done properly: next runs across time zones and daylight saving, plain-English explanations, and a job runner. Rust library + CLI | [![release](https://img.shields.io/github/v/release/Arax7X/atlas-cron?label=&color=1a1e38&labelColor=1a1e38)](https://github.com/Arax7X/atlas-cron/releases/latest) |
+| 📈 | **[atlas-chart](https://github.com/Arax7X/atlas-chart)** | Clean, accessible SVG charts with zero dependencies, from Rust or straight from CSV, including candlesticks for market data | [![release](https://img.shields.io/github/v/release/Arax7X/atlas-chart?label=&color=1a1e38&labelColor=1a1e38)](https://github.com/Arax7X/atlas-chart/releases/latest) |
+| 🧲 | **[dexter](https://github.com/Arax7X/dexter)** | Browser extension for Chrome and Firefox that finds every image, video, audio file and document on a page and downloads them, one by one or as a ZIP | [![release](https://img.shields.io/github/v/release/Arax7X/dexter?label=&color=1a1e38&labelColor=1a1e38)](https://github.com/Arax7X/dexter/releases/latest) |
 
 ## Developer tools
 
