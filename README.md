@@ -1,9 +1,5 @@
 <img src="assets/banner.svg" alt="Arax7X: developer tools, trading systems and security" width="100%">
 
-### Hi, I'm Arax7X 👋
-
-I build practical developer tools: Rust CLIs, browser extensions, and offline security auditors that are small, tested, and do one job well. The featured projects below ship with tests, CI and downloadable releases.
-
 **Featured**
 
 | | Project | What it does | Latest |
@@ -60,14 +56,3 @@ Nine local-first, read-only tools that work together. None of them scan remote h
 | 9 | [kube-lens](https://github.com/Arax7X/kube-lens) | Kubernetes manifest risks | Python |
 
 [Quickstart](QUICKSTART.md) · [Example output](EXAMPLES.md) · [Project status](STATUS.md) · [Suite metadata](defensive-suite.json)
-
-## How I build
-
-- Small tools with clear exit codes, JSON output and no surprises
-- Tests that cover the edge cases (daylight saving, leap years, real browsers)
-- CI on every push and automated releases
-- Minimal permissions and dependencies
-
-`Rust` `TypeScript` `JavaScript` `Python` `Lua` `Bash` · `React` `Next.js` `Vite` `GitHub Actions` `Arch Linux`
-
-<sub>The full project list is kept in [`portfolio.json`](portfolio.json).</sub>
