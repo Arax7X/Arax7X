@@ -11,14 +11,14 @@
     "url": "https://github.com/Arax7X/atlas-chart"
   },
   {
-    "name": "dexter",
+    "name": "trawl",
     "category": "System tools",
     "stack": [
       "JavaScript",
       "Chrome extension",
       "MV3"
     ],
-    "url": "https://github.com/Arax7X/dexter"
+    "url": "https://github.com/Arax7X/trawl"
   },
   {
     "name": "atlas-cron",
