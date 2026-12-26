@@ -1,13 +1,11 @@
-<img src="assets/banner.svg" alt="Arax7X: developer tools, trading systems and security" width="100%">
-
 **Featured**
 
-| | Project | What it does | Latest |
-| --- | --- | --- | --- |
-| ⏱️ | **[atlas-cron](https://github.com/Arax7X/atlas-cron)** | Cron expressions done properly: next runs across time zones and daylight saving, plain-English explanations, and a job runner. Rust library + CLI | [![release](https://img.shields.io/github/v/release/Arax7X/atlas-cron?label=&color=1a1e38&labelColor=1a1e38)](https://github.com/Arax7X/atlas-cron/releases/latest) |
-| 📈 | **[atlas-chart](https://github.com/Arax7X/atlas-chart)** | Clean, accessible SVG charts with zero dependencies, from Rust or straight from CSV, including candlesticks for market data | [![release](https://img.shields.io/github/v/release/Arax7X/atlas-chart?label=&color=1a1e38&labelColor=1a1e38)](https://github.com/Arax7X/atlas-chart/releases/latest) |
-| 🧲 | **[trawl](https://github.com/Arax7X/trawl)** | Browser extension for Chrome and Firefox that finds every image, video, audio file and document on a page and downloads them, one by one or as a ZIP | [![release](https://img.shields.io/github/v/release/Arax7X/trawl?label=&color=1a1e38&labelColor=1a1e38)](https://github.com/Arax7X/trawl/releases/latest) |
-| 🗂️ | **[atlas-tabs](https://github.com/Arax7X/atlas-tabs)** | Chrome extension that saves a window's tabs as named workspaces and reopens them later, keyboard friendly and fully tested | [![release](https://img.shields.io/github/v/release/Arax7X/atlas-tabs?label=&color=1a1e38&labelColor=1a1e38)](https://github.com/Arax7X/atlas-tabs/releases/latest) |
+| | Project | What it does |
+| --- | --- | --- |
+| ⏱️ | **[atlas-cron](https://github.com/Arax7X/atlas-cron)** | Cron expressions done properly: next runs across time zones and daylight saving, plain-English explanations, and a job runner. Rust library + CLI |
+| 📈 | **[atlas-chart](https://github.com/Arax7X/atlas-chart)** | Clean, accessible SVG charts with zero dependencies, from Rust or straight from CSV, including candlesticks for market data |
+| 🧲 | **[trawl](https://github.com/Arax7X/trawl)** | Browser extension for Chrome and Firefox that finds every image, video, audio file and document on a page and downloads them, one by one or as a ZIP |
+| 🗂️ | **[atlas-tabs](https://github.com/Arax7X/atlas-tabs)** | Chrome extension that saves a window's tabs as named workspaces and reopens them later, keyboard friendly and fully tested |
 
 ## Developer tools
 
