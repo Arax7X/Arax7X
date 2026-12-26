@@ -19,7 +19,7 @@
 | [mailhook](https://github.com/Arax7X/mailhook) | Send email over SMTP, Resend, Postmark or a webhook | Rust |
 | [relaykit](https://github.com/Arax7X/relaykit) | Route signals to Discord, Slack or JSON webhooks | Rust |
 | [spreadwatch](https://github.com/Arax7X/spreadwatch) | Forex and metals spread analysis from tick data: percentiles, hour-of-day profile, wide-spread episodes | Rust |
-| [atlas-tools](https://github.com/Arax7X/atlas-tools) | Dependency-light text and repository utilities | Bash / Python |
+| [atlas-tools](https://github.com/Arax7X/atlas-tools) | Whitespace, merge-marker and secret checks for any repo | Python |
 
 ## Browser and desktop
 
