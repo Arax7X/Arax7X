@@ -19,7 +19,7 @@ I build practical developer tools: Rust CLIs, browser extensions, and offline se
 |---|---|---|
 | [atlas-cron](https://github.com/Arax7X/atlas-cron) | DST-aware cron scheduling, explanations and a job runner | Rust |
 | [atlas-chart](https://github.com/Arax7X/atlas-chart) | Zero-dependency SVG charts and a CSV-to-chart CLI | Rust |
-| [atlasbase](https://github.com/Arax7X/atlasbase) | Supabase project diagnostics and migration workflows | Rust |
+| [atlasbase](https://github.com/Arax7X/atlasbase) | Linter that catches risky Supabase migrations: missing row level security, unbounded deletes, locking changes | Rust |
 | [mailhook](https://github.com/Arax7X/mailhook) | Typed email payload and HTTP provider client | Rust |
 | [relaykit](https://github.com/Arax7X/relaykit) | Priority-based routing for structured signals | Rust |
 | [spreadwatch](https://github.com/Arax7X/spreadwatch) | Forex bid/ask spread recorder and threshold monitor | Rust |
@@ -39,9 +39,9 @@ I build practical developer tools: Rust CLIs, browser extensions, and offline se
 
 | Project | Description | Stack |
 |---|---|---|
-| [atlasgraph](https://github.com/Arax7X/atlasgraph) | Interactive architecture graph interface | React / Vite |
-| [atlas-chat](https://github.com/Arax7X/atlas-chat) | API-backed chat interface | Next.js |
-| [atlas-splits](https://github.com/Arax7X/atlas-splits) | Match and speedrun split dashboard | Next.js / Python |
+| [atlasgraph](https://github.com/Arax7X/atlasgraph) | Interactive architecture map with JSON import and SVG export · [live demo](https://arax7x.github.io/atlasgraph/) | React / Vite |
+| [atlas-chat](https://github.com/Arax7X/atlas-chat) | Streaming chat for any OpenAI-compatible API or local model, with saved conversations | Next.js |
+| [atlas-splits](https://github.com/Arax7X/atlas-splits) | Speedrun stats from LiveSplit files: PB, sum of best, time saves · [live demo](https://arax7x.github.io/atlas-splits/) | Next.js / Python |
 
 ## Defensive security suite
 

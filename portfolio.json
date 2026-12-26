@@ -37,7 +37,7 @@
     "stack": [
       "Rust",
       "Supabase",
-      "CLI"
+      "Lint"
     ],
     "url": "https://github.com/Arax7X/atlasbase"
   },
@@ -86,8 +86,8 @@
     "category": "Interfaces",
     "stack": [
       "Next.js",
-      "React",
-      "API"
+      "Streaming",
+      "OpenAI API"
     ],
     "url": "https://github.com/Arax7X/atlas-chat"
   },
@@ -97,7 +97,7 @@
     "stack": [
       "Next.js",
       "Python",
-      "JSON"
+      "LiveSplit"
     ],
     "url": "https://github.com/Arax7X/atlas-splits"
   },
