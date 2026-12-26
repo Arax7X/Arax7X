@@ -39,7 +39,8 @@
       "Supabase",
       "Lint"
     ],
-    "url": "https://github.com/Arax7X/atlasbase"
+    "url": "https://github.com/Arax7X/atlasbase",
+    "release": "v0.2.0"
   },
   {
     "name": "spreadwatch",
@@ -89,7 +90,8 @@
       "Streaming",
       "OpenAI API"
     ],
-    "url": "https://github.com/Arax7X/atlas-chat"
+    "url": "https://github.com/Arax7X/atlas-chat",
+    "release": "v0.2.0"
   },
   {
     "name": "atlas-splits",
@@ -99,7 +101,8 @@
       "Python",
       "LiveSplit"
     ],
-    "url": "https://github.com/Arax7X/atlas-splits"
+    "url": "https://github.com/Arax7X/atlas-splits",
+    "release": "v0.2.0"
   },
   {
     "name": "atlaspackages",
