@@ -22,7 +22,7 @@ I build practical developer tools: Rust CLIs, browser extensions, and offline se
 | [atlasbase](https://github.com/Arax7X/atlasbase) | Linter that catches risky Supabase migrations: missing row level security, unbounded deletes, locking changes | Rust |
 | [mailhook](https://github.com/Arax7X/mailhook) | Typed email payload and HTTP provider client | Rust |
 | [relaykit](https://github.com/Arax7X/relaykit) | Priority-based routing for structured signals | Rust |
-| [spreadwatch](https://github.com/Arax7X/spreadwatch) | Forex bid/ask spread recorder and threshold monitor | Rust |
+| [spreadwatch](https://github.com/Arax7X/spreadwatch) | Forex and metals spread analysis from tick data: percentiles, hour-of-day profile, wide-spread episodes | Rust |
 | [atlas-tools](https://github.com/Arax7X/atlas-tools) | Dependency-light text and repository utilities | Bash / Python |
 
 ## Browser and desktop

@@ -48,9 +48,10 @@
     "stack": [
       "Rust",
       "Forex",
-      "CLI"
+      "Tick data"
     ],
-    "url": "https://github.com/Arax7X/spreadwatch"
+    "url": "https://github.com/Arax7X/spreadwatch",
+    "release": "v0.2.0"
   },
   {
     "name": "relaykit",
