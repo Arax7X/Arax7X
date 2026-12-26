@@ -69,7 +69,7 @@
     "stack": [
       "Rust",
       "Email",
-      "SDK"
+      "SMTP"
     ],
     "url": "https://github.com/Arax7X/mailhook"
   },

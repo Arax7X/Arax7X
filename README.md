@@ -16,7 +16,7 @@
 | [atlas-cron](https://github.com/Arax7X/atlas-cron) | DST-aware cron scheduling, explanations and a job runner | Rust |
 | [atlas-chart](https://github.com/Arax7X/atlas-chart) | Zero-dependency SVG charts and a CSV-to-chart CLI | Rust |
 | [atlasbase](https://github.com/Arax7X/atlasbase) | Linter that catches risky Supabase migrations: missing row level security, unbounded deletes, locking changes | Rust |
-| [mailhook](https://github.com/Arax7X/mailhook) | Typed email payload and HTTP provider client | Rust |
+| [mailhook](https://github.com/Arax7X/mailhook) | Send email over SMTP, Resend, Postmark or a webhook | Rust |
 | [relaykit](https://github.com/Arax7X/relaykit) | Priority-based routing for structured signals | Rust |
 | [spreadwatch](https://github.com/Arax7X/spreadwatch) | Forex and metals spread analysis from tick data: percentiles, hour-of-day profile, wide-spread episodes | Rust |
 | [atlas-tools](https://github.com/Arax7X/atlas-tools) | Dependency-light text and repository utilities | Bash / Python |
