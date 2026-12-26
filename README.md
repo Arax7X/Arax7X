@@ -7,6 +7,16 @@
 | 🧲 | **[trawl](https://github.com/Arax7X/trawl)** | Browser extension for Chrome and Firefox that finds every image, video, audio file and document on a page and downloads them, one by one or as a ZIP |
 | 🗂️ | **[atlas-tabs](https://github.com/Arax7X/atlas-tabs)** | Chrome extension that saves a window's tabs as named workspaces and reopens them later, keyboard friendly and fully tested |
 
+## Business and finance tools
+
+| Project | Description | Stack |
+|---|---|---|
+| [paylint](https://github.com/Arax7X/paylint) | Checks SEPA payment files before the bank does | Python |
+| [matchbook](https://github.com/Arax7X/matchbook) | Matches bank statement lines to ledger entries without guessing | Python |
+| [dupepay](https://github.com/Arax7X/dupepay) | Finds invoices that are about to be paid twice | Python |
+| [logscrub](https://github.com/Arax7X/logscrub) | Removes personal data and tokens from logs before you share them | Python |
+| [certwatch](https://github.com/Arax7X/certwatch) | Warns before a TLS certificate expires | Python |
+
 ## Developer tools
 
 | Project | Description | Stack |
