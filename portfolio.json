@@ -139,10 +139,11 @@
     "category": "System tools",
     "stack": [
       "Rust",
-      "Image",
+      "Images",
       "CLI"
     ],
-    "url": "https://github.com/Arax7X/atlas-image"
+    "url": "https://github.com/Arax7X/atlas-image",
+    "release": "v0.2.0"
   },
   {
     "name": "atlas-tools",

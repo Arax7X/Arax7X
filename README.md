@@ -31,7 +31,7 @@ I build practical developer tools: Rust CLIs, browser extensions, and offline se
 |---|---|---|
 | [trawl](https://github.com/Arax7X/trawl) | Media finder and bulk downloader with ZIP export and a hover Save button | JavaScript (MV3) |
 | [atlas-tabs](https://github.com/Arax7X/atlas-tabs) | Save and restore browser windows as named workspaces, no duplicates | JavaScript (MV3) |
-| [atlas-image](https://github.com/Arax7X/atlas-image) | Local image inspection and resizing CLI | Rust |
+| [atlas-image](https://github.com/Arax7X/atlas-image) | Batch resize, crop and convert images for the web; upright phone photos, no accidental overwrites | Rust |
 | [atlas-nvim](https://github.com/Arax7X/atlas-nvim) | Compact Neovim configuration that still starts when plugins can't download | Lua |
 | [atlaspackages](https://github.com/Arax7X/atlaspackages) | Arch Linux package repository and build tooling | Bash / PKGBUILD |
 
