@@ -253,5 +253,50 @@
     ],
     "release": "v0.1.0",
     "url": "https://github.com/Arax7X/kube-lens"
+  },
+  {
+    "name": "paylint",
+    "category": "Developer infrastructure",
+    "stack": [
+      "Python",
+      "CLI"
+    ],
+    "url": "https://github.com/Arax7X/paylint"
+  },
+  {
+    "name": "matchbook",
+    "category": "Developer infrastructure",
+    "stack": [
+      "Python",
+      "CLI"
+    ],
+    "url": "https://github.com/Arax7X/matchbook"
+  },
+  {
+    "name": "dupepay",
+    "category": "Developer infrastructure",
+    "stack": [
+      "Python",
+      "CLI"
+    ],
+    "url": "https://github.com/Arax7X/dupepay"
+  },
+  {
+    "name": "logscrub",
+    "category": "Developer infrastructure",
+    "stack": [
+      "Python",
+      "CLI"
+    ],
+    "url": "https://github.com/Arax7X/logscrub"
+  },
+  {
+    "name": "certwatch",
+    "category": "Developer infrastructure",
+    "stack": [
+      "Python",
+      "CLI"
+    ],
+    "url": "https://github.com/Arax7X/certwatch"
   }
 ]
