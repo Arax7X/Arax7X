@@ -47,6 +47,19 @@
 | [atlas-chat](https://github.com/Arax7X/atlas-chat) | Streaming chat for any OpenAI-compatible API or local model, with saved conversations | Next.js |
 | [atlas-splits](https://github.com/Arax7X/atlas-splits) | Speedrun stats from LiveSplit files: PB, sum of best, time saves · [live demo](https://arax7x.github.io/atlas-splits/) | Next.js / Python |
 
+## Security checks for companies
+
+Each one answers a single question about your own files or servers.
+
+| Project | Description | Stack |
+|---|---|---|
+| [actions-audit](https://github.com/Arax7X/actions-audit) | Finds GitHub Actions workflows that let outsiders run code or steal secrets | Python |
+| [mail-guard](https://github.com/Arax7X/mail-guard) | Checks whether other people can send email as your domain (SPF, DMARC, DKIM) | Python |
+| [tls-grade](https://github.com/Arax7X/tls-grade) | Grades the TLS setup of your own servers | Python |
+| [weblog-hunt](https://github.com/Arax7X/weblog-hunt) | Finds attack attempts in web logs and shows which ones got an answer | Python |
+| [depconfuse](https://github.com/Arax7X/depconfuse) | Finds private package names that a stranger could publish on a public registry | Python |
+| [payguard](https://github.com/Arax7X/payguard) | Holds suspicious outgoing payments for a second look | Python |
+
 ## Defensive security suite
 
 Nine local-first, read-only tools that work together. None of them scan remote hosts, run exploits, craft packets or collect credentials.
